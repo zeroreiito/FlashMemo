@@ -65,6 +65,9 @@ struct ContentView: View {
         // スタンプが押された瞬間に位置情報を取得！
         locationManager.requestLocation()
         
+        //同時に高速シャッターを切る
+        cameraManager.takePhoto()
+        
         print("【爆速保存】スタンプ: \(stamp)")
         
         // 0.8秒後にグルグルを解除してボタンを戻す
